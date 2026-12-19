@@ -231,6 +231,14 @@ com\.nvidia\..*
 
 # OPLUS adds
 com\.oplus\..*
+com\.oplusx\..*
+com\.coloros\.deepthinker
+com\.color\.inner\..*
+com\.color\.inner\.view\.*
+com\.itgsa\.opensdk\.wm
+com\.oppo\..*
+com\.oppo\.media
+com\.thundersoft\..*
 net\.oneplus\..*
 oplus\..*
 vendor\.oplus\..*
