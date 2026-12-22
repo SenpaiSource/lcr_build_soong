@@ -466,7 +466,8 @@ func (a *apexBundle) buildFileContexts(ctx android.ModuleContext) android.Path {
 	fileContextsDir += string(filepath.Separator)
 
 	if a.Platform() {
-		if !strings.HasPrefix(fileContextsDir, "system/sepolicy/") {
+		if !strings.HasPrefix(fileContextsDir, "system/sepolicy/") &&
+			!strings.HasPrefix(fileContextsDir, "packages/modules/AviumPopUpView/") {
 			ctx.PropertyErrorf("file_contexts", "should be under system/sepolicy, but found in  %q", fileContextsDir)
 		}
 	}
